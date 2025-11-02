@@ -1,0 +1,28 @@
+{
+    "users": [
+        {
+            "friend_requests": [],
+            "friends": [],
+            "password": "userPW3",
+            "username": "user3"
+        },
+        {
+            "friend_requests": [],
+            "friends": [],
+            "password": "userPW2",
+            "username": "user2"
+        },
+        {
+            "friend_requests": [],
+            "friends": [],
+            "password": "mingPW",
+            "username": "ming"
+        },
+        {
+            "friend_requests": [],
+            "friends": [],
+            "password": "userPW1",
+            "username": "user1"
+        }
+    ]
+}
